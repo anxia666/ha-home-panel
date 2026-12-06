@@ -57,63 +57,288 @@ config:
       - type: state-badge
         entity: light.zhu_wo_deng_kai_guan
         style:
-          left: 16%
-          top: 30%
+          left: 20%
+          top: 22%
+          transform: translate(-50%,-50%) scale(0.75)
+          background: rgba(30,30,30,0.45)
+          border-radius: 50%
+          backdrop-filter: blur(2px)
+        title: 主卧灯
+      - type: state-label
+        entity: light.zhu_wo_deng_kai_guan
+        text: 主卧灯
+        style:
+          left: 20%
+          top: 28%
+          transform: translate(-50%,-50%)
+          color: '#fff'
+          font-size: 11px
+          font-weight: '600'
+          text-shadow: 0 1px 3px rgba(0,0,0,0.8)
+          background: rgba(20,20,20,0.35)
+          padding: 1px 6px
+          border-radius: 6px
       - type: state-badge
         entity: light.xi_ding_deng_kai_guan
         style:
-          left: 16%
-          top: 72%
-      - type: state-icon
+          left: 22%
+          top: 38%
+          transform: translate(-50%,-50%) scale(0.75)
+          background: rgba(30,30,30,0.45)
+          border-radius: 50%
+          backdrop-filter: blur(2px)
+        title: 次卧灯
+      - type: state-label
+        entity: light.xi_ding_deng_kai_guan
+        text: 次卧灯
+        style:
+          left: 22%
+          top: 45%
+          transform: translate(-50%,-50%)
+          color: '#fff'
+          font-size: 11px
+          font-weight: '600'
+          text-shadow: 0 1px 3px rgba(0,0,0,0.8)
+          background: rgba(20,20,20,0.35)
+          padding: 1px 6px
+          border-radius: 6px
+      - type: state-badge
         entity: climate.yeelink_cn_571375382_v11
         style:
-          left: 44%
-          top: 28%
+          left: 74%
+          top: 20%
+          transform: translate(-50%,-50%) scale(0.75)
+          background: rgba(30,30,30,0.45)
+          border-radius: 50%
+          backdrop-filter: blur(2px)
+        title: 浴霸
+      - type: state-label
+        entity: climate.yeelink_cn_571375382_v11
+        text: 浴霸
+        style:
+          left: 74%
+          top: 27%
+          transform: translate(-50%,-50%)
+          color: '#fff'
+          font-size: 11px
+          font-weight: '600'
+          text-shadow: 0 1px 3px rgba(0,0,0,0.8)
+          background: rgba(20,20,20,0.35)
+          padding: 1px 6px
+          border-radius: 6px
       - type: state-badge
         entity: light.xi_ding_deng_kai_guan_2
         style:
-          left: 72%
-          top: 40%
-      - type: state-icon
+          left: 78%
+          top: 28%
+          transform: translate(-50%,-50%) scale(0.75)
+          background: rgba(30,30,30,0.45)
+          border-radius: 50%
+          backdrop-filter: blur(2px)
+        title: 客厅灯
+      - type: state-label
+        entity: light.xi_ding_deng_kai_guan_2
+        text: 客厅灯
+        style:
+          left: 78%
+          top: 35%
+          transform: translate(-50%,-50%)
+          color: '#fff'
+          font-size: 11px
+          font-weight: '600'
+          text-shadow: 0 1px 3px rgba(0,0,0,0.8)
+          background: rgba(20,20,20,0.35)
+          padding: 1px 6px
+          border-radius: 6px
+      - type: state-badge
         entity: climate.miir_ir02_7856_ir_aircondition_control
         style:
-          left: 85%
-          top: 42%
-      - type: state-icon
+          left: 84%
+          top: 36%
+          transform: translate(-50%,-50%) scale(0.75)
+          background: rgba(30,30,30,0.45)
+          border-radius: 50%
+          backdrop-filter: blur(2px)
+        title: 空调
+      - type: state-label
+        entity: climate.miir_ir02_7856_ir_aircondition_control
+        text: 空调
+        style:
+          left: 84%
+          top: 43%
+          transform: translate(-50%,-50%)
+          color: '#fff'
+          font-size: 11px
+          font-weight: '600'
+          text-shadow: 0 1px 3px rgba(0,0,0,0.8)
+          background: rgba(20,20,20,0.35)
+          padding: 1px 6px
+          border-radius: 6px
+      - type: state-badge
         entity: cover.babai_bb82mj_54f3_curtain
         style:
-          left: 70%
-          top: 20%
+          left: 68%
+          top: 30%
+          transform: translate(-50%,-50%) scale(0.75)
+          background: rgba(30,30,30,0.45)
+          border-radius: 50%
+          backdrop-filter: blur(2px)
+        title: 窗帘
       - type: state-label
+        entity: cover.babai_bb82mj_54f3_curtain
+        text: 窗帘
+        style:
+          left: 68%
+          top: 37%
+          transform: translate(-50%,-50%)
+          color: '#fff'
+          font-size: 11px
+          font-weight: '600'
+          text-shadow: 0 1px 3px rgba(0,0,0,0.8)
+          background: rgba(20,20,20,0.35)
+          padding: 1px 6px
+          border-radius: 6px
+      - type: state-badge
         entity: switch.xiaomi_cn_921143496_ts10_on_p_2_1
         style:
-          left: 92%
-          top: 30%
-        prefix: 洗碗
-      - type: state-badge
-        entity: sensor.dian_shi_ju_lei_ji_dian_liang
+          left: 90%
+          top: 40%
+          transform: translate(-50%,-50%) scale(0.75)
+          background: rgba(30,30,30,0.45)
+          border-radius: 50%
+          backdrop-filter: blur(2px)
+        title: 洗碗机
+      - type: state-label
+        entity: switch.xiaomi_cn_921143496_ts10_on_p_2_1
+        text: 洗碗机
         style:
-          left: 85%
-          top: 62%
+          left: 90%
+          top: 47%
+          transform: translate(-50%,-50%)
+          color: '#fff'
+          font-size: 11px
+          font-weight: '600'
+          text-shadow: 0 1px 3px rgba(0,0,0,0.8)
+          background: rgba(20,20,20,0.35)
+          padding: 1px 6px
+          border-radius: 6px
       - type: state-badge
         entity: sensor.yun_mi_bing_xiang_leng_cang_shi_ji_wen_du
         style:
-          left: 92%
-          top: 50%
-      - type: state-icon
+          left: 86%
+          top: 42%
+          transform: translate(-50%,-50%) scale(0.75)
+          background: rgba(30,30,30,0.45)
+          border-radius: 50%
+          backdrop-filter: blur(2px)
+        title: 冰箱
+      - type: state-label
+        entity: sensor.yun_mi_bing_xiang_leng_cang_shi_ji_wen_du
+        text: 冰箱
+        style:
+          left: 86%
+          top: 49%
+          transform: translate(-50%,-50%)
+          color: '#fff'
+          font-size: 11px
+          font-weight: '600'
+          text-shadow: 0 1px 3px rgba(0,0,0,0.8)
+          background: rgba(20,20,20,0.35)
+          padding: 1px 6px
+          border-radius: 6px
+      - type: state-badge
+        entity: sensor.dian_shi_ju_lei_ji_dian_liang
+        style:
+          left: 80%
+          top: 44%
+          transform: translate(-50%,-50%) scale(0.75)
+          background: rgba(30,30,30,0.45)
+          border-radius: 50%
+          backdrop-filter: blur(2px)
+        title: 插排
+      - type: state-label
+        entity: sensor.dian_shi_ju_lei_ji_dian_liang
+        text: 插排电量
+        style:
+          left: 80%
+          top: 51%
+          transform: translate(-50%,-50%)
+          color: '#fff'
+          font-size: 11px
+          font-weight: '600'
+          text-shadow: 0 1px 3px rgba(0,0,0,0.8)
+          background: rgba(20,20,20,0.35)
+          padding: 1px 6px
+          border-radius: 6px
+      - type: state-badge
         entity: vacuum.p20_ultra_plus
         style:
-          left: 60%
-          top: 70%
+          left: 70%
+          top: 44%
+          transform: translate(-50%,-50%) scale(0.75)
+          background: rgba(30,30,30,0.45)
+          border-radius: 50%
+          backdrop-filter: blur(2px)
+        title: 扫地机
+      - type: state-label
+        entity: vacuum.p20_ultra_plus
+        text: 扫地机
+        style:
+          left: 70%
+          top: 51%
+          transform: translate(-50%,-50%)
+          color: '#fff'
+          font-size: 11px
+          font-weight: '600'
+          text-shadow: 0 1px 3px rgba(0,0,0,0.8)
+          background: rgba(20,20,20,0.35)
+          padding: 1px 6px
+          border-radius: 6px
       - type: state-badge
         entity: sensor.jia_ting_shui_fei_zhang_dan_shui_fei_zong_dai_jiao_jin_e
         style:
-          left: 44%
-          top: 70%
-        prefix: 水费
+          left: 35%
+          top: 62%
+          transform: translate(-50%,-50%) scale(0.75)
+          background: rgba(30,30,30,0.45)
+          border-radius: 50%
+          backdrop-filter: blur(2px)
+        title: 水费
+      - type: state-label
+        entity: sensor.jia_ting_shui_fei_zhang_dan_shui_fei_zong_dai_jiao_jin_e
+        text: 水费待缴
+        style:
+          left: 35%
+          top: 69%
+          transform: translate(-50%,-50%)
+          color: '#fff'
+          font-size: 11px
+          font-weight: '600'
+          text-shadow: 0 1px 3px rgba(0,0,0,0.8)
+          background: rgba(20,20,20,0.35)
+          padding: 1px 6px
+          border-radius: 6px
       - type: state-badge
         entity: sensor.guo_jia_dian_wang_zhang_hu_yu_e
         style:
-          left: 60%
-          top: 82%
-        prefix: 电费
+          left: 50%
+          top: 62%
+          transform: translate(-50%,-50%) scale(0.75)
+          background: rgba(30,30,30,0.45)
+          border-radius: 50%
+          backdrop-filter: blur(2px)
+        title: 电费
+      - type: state-label
+        entity: sensor.guo_jia_dian_wang_zhang_hu_yu_e
+        text: 电费余额
+        style:
+          left: 50%
+          top: 69%
+          transform: translate(-50%,-50%)
+          color: '#fff'
+          font-size: 11px
+          font-weight: '600'
+          text-shadow: 0 1px 3px rgba(0,0,0,0.8)
+          background: rgba(20,20,20,0.35)
+          padding: 1px 6px
+          border-radius: 6px
