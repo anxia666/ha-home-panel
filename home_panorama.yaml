@@ -47,3 +47,73 @@ config:
       - sensor.sui_shen_wifi_sheng_yu_liu_liang
       - sensor.dian_shi_ju_lei_ji_dian_liang
       - sensor.dian_shi_ju_yun_xing_shi_jian
+  - title: 🗺️ 3D户型
+    path: floorplan3d
+    type: panel
+    cards:
+    - type: picture-elements
+      image: /local/floorplan/plan1.png
+      elements:
+      - type: state-badge
+        entity: light.zhu_wo_deng_kai_guan
+        style:
+          left: 16%
+          top: 30%
+      - type: state-badge
+        entity: light.xi_ding_deng_kai_guan
+        style:
+          left: 16%
+          top: 72%
+      - type: state-icon
+        entity: climate.yeelink_cn_571375382_v11
+        style:
+          left: 44%
+          top: 28%
+      - type: state-badge
+        entity: light.xi_ding_deng_kai_guan_2
+        style:
+          left: 72%
+          top: 40%
+      - type: state-icon
+        entity: climate.miir_ir02_7856_ir_aircondition_control
+        style:
+          left: 85%
+          top: 42%
+      - type: state-icon
+        entity: cover.babai_bb82mj_54f3_curtain
+        style:
+          left: 70%
+          top: 20%
+      - type: state-label
+        entity: switch.xiaomi_cn_921143496_ts10_on_p_2_1
+        style:
+          left: 92%
+          top: 30%
+        prefix: 洗碗
+      - type: state-badge
+        entity: sensor.dian_shi_ju_lei_ji_dian_liang
+        style:
+          left: 85%
+          top: 62%
+      - type: state-badge
+        entity: sensor.yun_mi_bing_xiang_leng_cang_shi_ji_wen_du
+        style:
+          left: 92%
+          top: 50%
+      - type: state-icon
+        entity: vacuum.p20_ultra_plus
+        style:
+          left: 60%
+          top: 70%
+      - type: state-badge
+        entity: sensor.jia_ting_shui_fei_zhang_dan_shui_fei_zong_dai_jiao_jin_e
+        style:
+          left: 44%
+          top: 70%
+        prefix: 水费
+      - type: state-badge
+        entity: sensor.guo_jia_dian_wang_zhang_hu_yu_e
+        style:
+          left: 60%
+          top: 82%
+        prefix: 电费
