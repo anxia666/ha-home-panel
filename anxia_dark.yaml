@@ -1,0 +1,41 @@
+anxia_dark:
+  # 深色简约: 参考 matt8707/hass-config
+  modes: { dark: { .: . } }
+
+  # 背景: 近黑
+  primary-background-color: "#0c0d0d"
+  secondary-background-color: "#111214"
+  card-background-color: "#18191b"
+
+  # 文字: 灰白
+  primary-text-color: "#e1e3e5"
+  secondary-text-color: "#9da0a2"
+
+  # 卡片: 无边框阴影, 纯色块
+  ha-card-box-shadow: none
+  ha-card-border-width: 0
+  ha-card-border-radius: "12px"
+
+  # 主色: 品牌蓝(激活态)
+  primary-color: "#3182b7"
+  state-icon-active-color: "#3182b7"
+  state-icon-color: "#9da0a2"
+  accent-color: "#3182b7"
+
+  # 开关: 灰调
+  switch-checked-color: "#4a4d50"
+  switch-unchecked-button-color: "#3b4041"
+  switch-unchecked-track-color: "#0c0d0d"
+
+  # 侧栏
+  paper-listbox-background-color: "#111214"
+  sidebar-selected-icon-color: "#3182b7"
+  sidebar-selected-text-color: "#3182b7"
+
+  # 顶栏隐藏
+  app-header-background-color: "#0c0d0d"
+  app-header-text-color: "#e1e3e5"
+
+  # 分割线弱化
+  divider-color: "rgba(255,255,255,0.04)"
+  states-button-height: "44px"
