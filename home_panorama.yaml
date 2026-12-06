@@ -1,0 +1,49 @@
+config:
+  title: 我的家
+  views:
+  - title: 🏠 全景
+    path: home
+    cards:
+    - type: entities
+      title: 🛋️ 客厅
+      entities:
+      - light.xi_ding_deng_kai_guan_2
+      - cover.babai_bb82mj_54f3_curtain
+      - climate.miir_ir02_7856_ir_aircondition_control
+      - switch.an_xia_301_zhi_neng_cha_pai_cha_kong_1
+      - switch.an_xia_301_zhi_neng_cha_pai_cha_kong_2
+      - switch.an_xia_301_zhi_neng_cha_pai_cha_kong_3
+      - switch.an_xia_301_zhi_neng_cha_pai_cha_kong_4
+      - switch.an_xia_301_zhi_neng_cha_pai_cha_kong_5
+      - switch.an_xia_301_zhi_neng_cha_pai_cha_kong_6
+    - type: entities
+      title: 🛏️ 卧室 & 空调
+      entities:
+      - light.zhu_wo_deng_kai_guan
+      - light.xi_ding_deng_kai_guan
+      - climate.lumi_mcn02_89ff_air_conditioner
+      - vacuum.p20_ultra_plus
+    - type: entities
+      title: 🍳 厨房
+      entities:
+      - sensor.yun_mi_bing_xiang_leng_cang_shi_ji_wen_du
+      - sensor.yun_mi_bing_xiang_leng_dong_shi_ji_wen_du
+      - sensor.chunmi_normal2_85af_cooker
+      - switch.xiaomi_cn_921143496_ts10_on_p_2_1
+    - type: entities
+      title: 🛁 卫生间
+      entities:
+      - climate.yeelink_cn_571375382_v11
+      - switch.yeelink_cn_571375382_v11_heating_p_3_3
+      - switch.yeelink_cn_571375382_v11_ventilation_p_3_
+      - light.yeelink_cn_571375382_v11_s_2_light
+    - type: entities
+      title: 💰 账单与能耗
+      entities:
+      - sensor.guo_jia_dian_wang_zhang_hu_yu_e
+      - sensor.hua_run_ran_qi_ran_qi_zhang_hu_yu_e
+      - sensor.jia_ting_shui_fei_zhang_dan_zhang_hu_yu_e
+      - sensor.lian_tong_hua_fei_xin_xi_hua_fei_yu_e
+      - sensor.sui_shen_wifi_sheng_yu_liu_liang
+      - sensor.dian_shi_ju_lei_ji_dian_liang
+      - sensor.dian_shi_ju_yun_xing_shi_jian
